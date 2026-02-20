@@ -1,0 +1,91 @@
+@define-color bg          #1a1b26; 
+@define-color fg          #a9b1d6; 
+@define-color blk         #32344a; 
+@define-color red         #f7768e; 
+@define-color grn         #9ece6a; 
+@define-color ylw         #e0af68; 
+@define-color blu         #7aa2f7; 
+@define-color mag         #ad8ee6; 
+@define-color cyn         #0db9d7; 
+@define-color brblk       #616579; 
+@define-color white       #ffffff; 
+@define-color softLilac   #8a97f2;
+/* @define-color brightLilac #93a7ff; */
+@define-color brightLilac #c7bdff;
+
+* {
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+window#waybar {
+    background-color: transparent;
+    color: @fg;
+}
+
+#workspaces button {
+    padding: 0 4px;
+    color: @softLilac;
+    background: transparent;
+    transition: all 0.3s ease;
+    border-radius: 0;
+}
+#workspaces button:hover {
+    box-shadow: none;
+    border-color: transparent;
+    text-shadow: 0 0 5px @softLilac; 
+}
+#workspaces button.active {
+    color: @brightLilac;
+    /* border-bottom: 2px solid @softLilac; */
+}
+#workspaces button.empty {
+    color: @brblk;
+}
+#workspaces button.empty.active {
+    color: @brightLilac;
+}
+#workspaces button.urgent {
+    background-color: @red;
+}
+
+#workspaces,
+#clock,
+#custom-launcher,
+#tray {
+    padding: 0 8px;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 5px;
+    padding: 0 10px;
+    margin: 2px;
+}
+
+.modules-right {
+   padding: 0 15px;
+   /* background-color: rgba(0, 0, 0, 0.6); */
+}
+
+#bluetooth,
+#wireplumber,
+#network,
+#cpu,
+#memory,
+#disk {
+  color: @brightLilac;
+  padding: 0 4px;
+}
+
+
+#network.disconnected {
+    background-color: @red;
+}
+
+#tray {
+    background-color: #2980b9;
+}
+
+#custom-launcher {
+  color: @fg;
+  font-size: 16px;
+}
